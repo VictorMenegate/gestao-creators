@@ -1,0 +1,10 @@
+{
+  "telas": [
+    { "nome": "inicio", "rota": "/" },
+    { "nome": "ficha", "rota": "/creators/1" },
+    { "nome": "campanha", "rota": "/campanhas/2" },
+    { "nome": "vendas", "rota": "/vendas" },
+    { "nome": "pagamentos", "rota": "/pagamentos" },
+    { "nome": "portal", "rota": "/portal/demo-lia" }
+  ]
+}
